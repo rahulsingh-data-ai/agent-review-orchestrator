@@ -1,0 +1,5 @@
+{
+  "north-inventory": {"expected": 3, "received": 2, "source_total": 18, "warehouse_total": 18},
+  "west-ledger": {"expected": 2, "received": 2, "source_total": 930, "warehouse_total": 910},
+  "daily-orders": {"expected": 4, "received": 4, "source_total": 87, "warehouse_total": 87}
+}
